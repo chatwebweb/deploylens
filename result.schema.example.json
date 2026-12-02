@@ -1,0 +1,21 @@
+{
+  "platform": "example",
+  "tested_at": "YYYY-MM-DD",
+  "status": "usable|conditional|unavailable|retest",
+  "free_tier": {
+    "credit_card_required": false,
+    "vcpu": null,
+    "ram_mb": null,
+    "disk_mb": null,
+    "hours_month": null
+  },
+  "deployment": {
+    "runtime": "python|node|go|static",
+    "success": false,
+    "url": null,
+    "http_status": null,
+    "ttfb_seconds": [],
+    "cold_start_seconds": null
+  },
+  "notes": []
+}
